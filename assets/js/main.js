@@ -574,7 +574,7 @@
       const msg = form.parentElement.querySelector(".msg");
       const valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.value);
       input.setAttribute("aria-invalid", String(!valid));
-      if (msg) { msg.style.color = valid ? "" : "#ff9a8a"; msg.textContent = valid ? "You're subscribed — look for our next issue in your inbox." : "Please enter a valid email address."; }
+      if (msg) { msg.style.color = valid ? "" : "#ff9a8a"; msg.textContent = valid ? "Preview only — this concept site doesn't create subscriptions." : "Please enter a valid email address."; }
       if (valid) form.reset();
     });
   });

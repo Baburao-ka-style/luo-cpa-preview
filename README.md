@@ -2,6 +2,8 @@
 
 A static, dependency-free redesign of [luocpapllc.com](https://www.luocpapllc.com/). It's six pages of HTML plus one CSS file and one JS file.
 
+> **Concept only. Not affiliated with or endorsed by Luo CPA PLLC.** Every page has a disclaimer banner and a `noindex, nofollow` robots tag, and the forms send nothing. Keep these in place for as long as the site is public. Don't add the firm's structured data or a copyright claim unless the firm takes the site over.
+
 ## Run it locally
 
 ```bash
